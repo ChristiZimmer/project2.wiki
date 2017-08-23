@@ -1,4 +1,3 @@
-# User Stories
 * As a tennis player I can log in to look at stuff
 * As a tennis player I can register in a tournament to participate and change ranking
 * As a tennis player I can change trainers to improve my skills
